@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Elevador.vcxproj" />
+  <Project Path="Elevador.vcxproj" Id="99d9da24-63d1-4067-bbf4-34222ef4c191" />
 </Solution>
